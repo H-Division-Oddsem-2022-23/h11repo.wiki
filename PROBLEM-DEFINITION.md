@@ -1,5 +1,5 @@
 |NEED STATEMENT|:INTERACTIVE TOYS FOR FUN LEARNING 
-
+|1.1|QUESTION AND ANSWER
 |SI NO|QUESTIONS|ANSWERS|OBJECTIVE|FUNCTION|CONSTRAINT|
 |----|--------------|-------------|-------|-------|--------|
 |1|What purpose should the toy serve?|The toy must be able to provide descrition about topic||Function||
