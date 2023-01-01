@@ -5,7 +5,10 @@
 ![INTRACTIVE ](https://user-images.githubusercontent.com/120156140/210174625-edc3e5b9-fca3-4f70-a265-4f36dcc46a43.png)
 |
 
-# |1.2|:MORPHOLOGY CHART
+#  |1.2| :FUNCTION CLUSTERING 
+![TOYZZZZZZ](https://user-images.githubusercontent.com/120156140/210177974-0a050ad6-c53d-4194-aa53-7daa25de1714.png)
+
+# |1.3|:MORPHOLOGY CHART
 |SI NO|SUBFUNTION|MEANS1|MEANS2|MEANS3|MEANS4|
 |-----|-----------|-------------|------------|------------|-----------|
 |1|EXTERNA MATERIAL|ALUMINIUM SHEET ![ba1ab2bf-8932-4fb7-8c50-b7388ec3ee88](https://user-images.githubusercontent.com/120156140/210175427-ed154a51-ff83-4184-9b72-ff7348bcc367.jpg)|ACRYLIC SHEET ![image](https://user-images.githubusercontent.com/120156140/210175723-a82fa76b-ce7c-4c7c-af9f-33c38d374404.png)|POLYCARBONATE SHEET ![image](https://user-images.githubusercontent.com/120156140/210175824-768aa4e3-b687-4980-8a07-c5aa5501d15a.png)| PLASTIC SHEET ![image](https://user-images.githubusercontent.com/120156140/210175890-e535b425-57cb-427d-a5a2-c56a0c808105.png)|
