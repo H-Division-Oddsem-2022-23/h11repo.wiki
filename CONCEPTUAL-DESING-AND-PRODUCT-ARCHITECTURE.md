@@ -16,7 +16,7 @@
 |12|should the toy be semiautomatic or automatic|semiautomatic|Objective|||
 |13|what should be the weight of the toy|5kg|||constraint
 
-1.1:FUNCTIONAL TREE
+# |1.1|:FUNCTIONAL TREE
 |
 ![INTRACTIVE ](https://user-images.githubusercontent.com/120156140/210174625-edc3e5b9-fca3-4f70-a265-4f36dcc46a43.png)
 |
