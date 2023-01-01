@@ -31,7 +31,7 @@
 |5|BATTERY|LSA BATTERY![image](https://user-images.githubusercontent.com/120156140/210176736-36266982-811e-4324-961b-20d285c03f69.png)|LI ION BATTERY![image](https://user-images.githubusercontent.com/120156140/210176755-04fd25d0-fb8f-4dde-9dda-4cdce4fc59a0.png)|||
 |6|ADAPTER|AC ADAPTER![image](https://user-images.githubusercontent.com/120156140/210176774-ba929e98-fddb-4b9f-b261-7417fe488863.png)|USA![image](https://user-images.githubusercontent.com/120156140/210176791-44b1b182-dcd0-40ff-b290-2a64f222fb25.png)
 |||
-|7|SPEAKER|||||
+|7|SPEAKER|![image](https://user-images.githubusercontent.com/120156140/210176837-ff2629a8-cadf-44b7-9d49-d1ac4be576eb.png)||||
 |
 
 
