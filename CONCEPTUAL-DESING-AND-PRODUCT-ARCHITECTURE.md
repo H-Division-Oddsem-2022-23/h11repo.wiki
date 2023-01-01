@@ -21,7 +21,7 @@
 ![INTRACTIVE ](https://user-images.githubusercontent.com/120156140/210174625-edc3e5b9-fca3-4f70-a265-4f36dcc46a43.png)
 |
 
-|1.2|:MORPHOLOGY CHART
+# |1.2|:MORPHOLOGY CHART
 |SI NO|SUBFUNTION|MEANS1|MEANS2|MEANS3|MEANS4|
 |-----|-----------|-------------|------------|------------|-----------|
 |1|EXTERNAL MATRIAL|||||
