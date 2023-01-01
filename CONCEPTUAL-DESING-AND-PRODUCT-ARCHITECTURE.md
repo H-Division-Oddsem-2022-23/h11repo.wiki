@@ -24,7 +24,7 @@
 # |1.2|:MORPHOLOGY CHART
 |SI NO|SUBFUNTION|MEANS1|MEANS2|MEANS3|MEANS4|
 |-----|-----------|-------------|------------|------------|-----------|
-|1|EXTERNA MATERIAL|![ba1ab2bf-8932-4fb7-8c50-b7388ec3ee88](https://user-images.githubusercontent.com/120156140/210175427-ed154a51-ff83-4184-9b72-ff7348bcc367.jpg)|||
+|1|EXTERNA MATERIAL|ALUMINIUM SHEET ![ba1ab2bf-8932-4fb7-8c50-b7388ec3ee88](https://user-images.githubusercontent.com/120156140/210175427-ed154a51-ff83-4184-9b72-ff7348bcc367.jpg)|||
 |2|MOTOR|||||
 |3|SENSOR|||||
 |4|INDICATOR||||
