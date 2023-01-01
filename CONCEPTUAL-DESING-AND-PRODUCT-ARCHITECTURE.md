@@ -7,7 +7,7 @@
 |3|The look of toy should be plain or combination of colour?|Combination of colour|Objective|||
 |4|Should the model speak or display something|only speak||Funtion||
 |5|What should be the size of the toy? |Half feet in height|||Constraint|
-|6|what is the budget that would suit you? |Rs 1500 per toy|||Constraint|
+|6|what is the budget that would suit you? |Rs 1500/- per toy|||Constraint|
 |7|Do you need a charging system or key to be rotated in the toy|charging system|Objective|||
 |8|Do you require some music to be added|soft music is better ||Function ||
 |9|Do you need a control system?|Yes controlling system with mobile app would app would serve better|Objective|||
