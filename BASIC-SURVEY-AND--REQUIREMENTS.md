@@ -1,4 +1,33 @@
-|Sl.No| Observations from survey| Requirements|
+|NEED STATEMENT|:INTERACTIVE TOYS FOR FUN LEARNING 
+
+|SI NO|QUESTIONS|ANSWERS|OBJECTIVE|FUNCTION|CONSTRAINT|
+|----|--------------|-------------|-------|-------|--------|
+|1|What purpose should the toy serve?|The toy must be able to provide descrition about topic||Function||
+|2|Should the toy be portable or static|Portable|Objective||||
+|3|The look of toy should be plain or combination of colour?|Combination of colour|Objective|||
+|4|Should the model speak or display something|only speak||Funtion||
+|5|What should be the size of the toy? |Half feet in height|||Constraint|
+|6|what is the budget that would suit you? |Rs 1500/- per toy|||Constraint|
+|7|Do you need a charging system or key to be rotated in the toy|charging system|Objective|||
+|8|Do you require some music to be added|soft music is better ||Function ||
+|9|Do you need a control system?|Yes controlling system with mobile app would app would serve better|Objective|||
+|10|Do you need a robotic component |Yes a robotic arm||Function||
+|11|How many such toys do you required?|10|||Constraint|
+|12|should the toy be semiautomatic or automatic|Semiautomatic|Objective|||
+|13|what should be the weight of the toy|5kg|||Constraint
+
+
+
+
+
+
+
+
+
+
+
+
+|Sl.No| Observations from survey| Requirements| 
 |----|-------|-----|
 |1|Weight of toy| It should be easy to carry|
 |2|Cost|Toy should be built with minimum cost|
