@@ -75,7 +75,7 @@ Toy should be light weighted around 2 kg for portable use toy must not exceed 1.
 |5| Indication through Led|
 |6| Controlling system|
 
-Problem definition version 1.3**
+Problem definition version 1.3 
 Design a semiautomatic interactive toy which is portable, made of combination of colours and consists of Adaptor system .Toy should be light weighted around 2 kg for portable use toy must not exceed 1.5 feet of height the bill should not exceed 1500 user accessbility is 3 to 4 at time.
 
 
