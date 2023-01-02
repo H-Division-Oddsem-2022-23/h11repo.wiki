@@ -1,5 +1,5 @@
 #|NEED STATEMENT|:INTERACTIVE TOYS FOR FUN LEARNING 
-#|1.1|:QUESTION AND ANSWER
+# |1.1|:QUESTION AND ANSWER
 |SI NO|QUESTIONS|ANSWERS|OBJECTIVE|FUNCTION|CONSTRAINT|
 |----|--------------|-------------|-------|-------|--------|
 |1|What purpose should the toy serve?|The toy must be able to provide descrition about topic||Function||
@@ -39,7 +39,7 @@
 
 
 
-#|1.2|: Identifying clients Objectives
+# |1.2|: Identifying clients Objectives
 |Sl. No| Objectives|
 |------|-----------|
 |1|Toy should be portable|
@@ -48,7 +48,7 @@
 |4| Adaptor system must be available|
 
 
-#|1.3|: Identify Constraints
+# |1.3|: Identify Constraints
 |Sl. No| Constraints|
 |------|-------|
 |1|Toy should be medium weighted around 5 kg|
@@ -59,7 +59,7 @@
 |6|Number of toys needed|
 
 
-#|1.4|: Identifying Functions
+# |1.4|: Identifying Functions
 |Sl. No| Functions|
 |------|---------|
 |1|Robotic arm for waving|
