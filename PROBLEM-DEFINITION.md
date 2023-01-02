@@ -10,7 +10,7 @@
 |6|what is the budget that would suit you? |Rs 1500/-|||Constraint|
 |7|Do you need a adaptor system or key to be rotated in the toy|adaptor system|Objective|||
 |8|Do you require some music to be added|soft music is better ||Function ||
-|9|Do you need a control system?|Yes controlling system with mobile app would  serve better|Function|||
+|9|Do you need a control system?|Yes controlling system with mobile app would  serve better||Function||
 |10|Do you need a robotic component |Yes a robotic arm||Function||
 |11|How many such toys do you required?|10|||Constraint|
 |12|should the toy be semiautomatic or automatic|Semiautomatic|Objective|||
