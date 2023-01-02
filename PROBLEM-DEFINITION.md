@@ -63,7 +63,7 @@ Design a semiautomatic interactive toy which is portable, made of combination of
 |6|Number of toys needed|
 
 **Problem defination version 1.2**
-Toy should be light weighted around 2 kg for portable use toy must not exceed 1.5 feet of height the bill should not exceed 1500 user accessbility is 3 to 4 at time 
+Toy should be light weighted around 2 kg for portable use,toy must not exceed 1.5 feet of height,the bill should not exceed 1500 user accessbility is 3 to 4 at time.
  
 # |1.5|: Identifying Functions
 |Sl. No| Functions|
