@@ -2,7 +2,7 @@
 # |1.1|:QUESTION AND ANSWER
 |SI NO|QUESTIONS|ANSWERS|OBJECTIVE|FUNCTION|CONSTRAINT|
 |----|--------------|-------------|-------|-------|--------|
-|1|What purpose should the toy serve?|The toy must be able to provide descrition about topic||Function||
+|1|What purpose should the toy serve?|The toy must be able to provide description about topic||Function||
 |2|Should the toy be portable or static|Portable|Objective||||
 |3|The look of toy should be plain or combination of colour?|Combination of colour|Objective|||
 |4|Should the model speak or display something|only speak||Funtion||
