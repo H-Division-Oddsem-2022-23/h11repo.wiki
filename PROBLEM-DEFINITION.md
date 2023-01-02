@@ -56,7 +56,7 @@ Design a semiautomatic interactive toy which is portable, made of combination of
 |Sl. No| Constraints|
 |------|-------|
 |1|Toy should be medium weighted around 2 kg|
-|2| Height of toy is half feet|
+|2| Height of toy is 1.5 feet|
 |3|Budget of toy is around 1500 to 2000|
 |4|user accessibility is 3 or 4 users  at a time|
 |5|combination of light weight and heavy materials|
