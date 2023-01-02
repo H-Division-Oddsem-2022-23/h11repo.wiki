@@ -26,7 +26,7 @@
 
 
 
-# |1.2|:
+# |1.2|:Basic Survey and Requirement 
 |Sl.No| Observations from survey| Requirements| 
 |----|-------|-----|
 |1|Weight of toy| It should be easy to carry|
