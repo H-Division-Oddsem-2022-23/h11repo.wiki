@@ -26,7 +26,7 @@
 
 
 
-
+# |1.2|:
 |Sl.No| Observations from survey| Requirements| 
 |----|-------|-----|
 |1|Weight of toy| It should be easy to carry|
@@ -39,7 +39,7 @@
 
 
 
-# |1.2|: Identifying clients Objectives
+# |1.3|: Identifying clients Objectives
 |Sl. No| Objectives|
 |------|-----------|
 |1|Toy should be portable|
@@ -48,7 +48,7 @@
 |4| Adaptor system must be available|
 
 
-# |1.3|: Identify Constraints
+# |1.4|: Identify Constraints
 |Sl. No| Constraints|
 |------|-------|
 |1|Toy should be medium weighted around 5 kg|
@@ -59,7 +59,7 @@
 |6|Number of toys needed|
 
 
-# |1.4|: Identifying Functions
+# |1.5|: Identifying Functions
 |Sl. No| Functions|
 |------|---------|
 |1|Robotic arm for waving|
