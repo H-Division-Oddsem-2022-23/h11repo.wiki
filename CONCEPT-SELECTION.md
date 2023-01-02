@@ -18,3 +18,4 @@ Pugh Chart
 |use of standard|7|Datum|+|-|
 | +Score|  |  |
 |-Score|   |  |
+|Total score|  |
