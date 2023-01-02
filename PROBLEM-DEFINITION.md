@@ -45,8 +45,7 @@ Identifying clients Objectives
 |1|Toy should be portable|
 |2|Toy should contain combination of colours|
 |3|Toy should be semi automatic|
-|4| Controlling system with mobile app|
-|5| Charging system must be available|
+|4| Adaptor system must be available|
 
 
 Identify Constraints
