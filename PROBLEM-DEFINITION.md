@@ -48,6 +48,10 @@
 |4| Adaptor system must be available|
 
 
+
+ **Problem definition version 1.1**
+Design a semiautomatic interactive toy which is portable, made of combination of colours and consists of Adaptor system 
+
 # |1.4|: Identify Constraints
 |Sl. No| Constraints|
 |------|-------|
