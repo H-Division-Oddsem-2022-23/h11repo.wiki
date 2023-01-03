@@ -1,9 +1,9 @@
 
 
 # |1.1|:FUNCTION TREE
-|
-![INTRACTIVE ](https://user-images.githubusercontent.com/120156140/210174625-edc3e5b9-fca3-4f70-a265-4f36dcc46a43.png)
-|
+
+![Screenshot (1)](https://user-images.githubusercontent.com/120439979/210301407-5ae81ebd-1960-46d8-b4e6-8152b8b9ae4c.png)
+
 
 #  |1.2| :FUNCTION CLUSTERING 
 ![TOYZZZZZZ](https://user-images.githubusercontent.com/120156140/210177974-0a050ad6-c53d-4194-aa53-7daa25de1714.png)
@@ -17,7 +17,7 @@
 |4|ADAPTER|AC ADAPTER![image](https://user-images.githubusercontent.com/120156140/210176774-ba929e98-fddb-4b9f-b261-7417fe488863.png)|USB![image](https://user-images.githubusercontent.com/120156140/210176791-44b1b182-dcd0-40ff-b290-2a64f222fb25.png)
 |||
 |5|SPEAKER|![image](https://user-images.githubusercontent.com/120156140/210176837-ff2629a8-cadf-44b7-9d49-d1ac4be576eb.png)||||
-|
+|6|
 
  |Sl. No |Subsystems|
 |----|----|
