@@ -1,6 +1,6 @@
 # NEED STATEMENT
 
-Need of an interactive toy for students which provides with description of the topic.it plays an informatiVE role 
+Need of an interactive toy for students which provides with description of the topic.It plays an informative role 
  
 # 1.1:QUESTION AND ANSWER
 |SI NO|QUESTIONS|ANSWERS|OBJECTIVE|FUNCTION|CONSTRAINT|
