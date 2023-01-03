@@ -16,9 +16,7 @@
 |3|INDICATOR|ON/OFF ![image](https://user-images.githubusercontent.com/120156140/210176645-6a010830-376d-48c8-bfca-3dcace172266.png)|MAGNETIC BUZZER![image](https://user-images.githubusercontent.com/120156140/210176691-adbb2994-a598-4263-a89d-2bc96e5e2393.png)|ELECTRONIC BUZZER![image](https://user-images.githubusercontent.com/120156140/210176712-0a90cfee-def5-48d6-873f-ea2bfe0ed291.png)
 |4|ADAPTER|AC ADAPTER![image](https://user-images.githubusercontent.com/120156140/210176774-ba929e98-fddb-4b9f-b261-7417fe488863.png)|USB![image](https://user-images.githubusercontent.com/120156140/210176791-44b1b182-dcd0-40ff-b290-2a64f222fb25.png)
 |||
-|5|SPEAKER|![image](https://user-images.githubusercontent.com/120156140/210176837-ff2629a8-cadf-44b7-9d49-d1ac4be576eb.png)|
-![image](https://user-images.githubusercontent.com/120439979/210302408-679bd461-b1fb-4fef-9711-76f01cbe4f64.png)
-|||
+|5|SPEAKER|10W WIRED SPEAKER![image](https://user-images.githubusercontent.com/120439979/210302408-679bd461-b1fb-4fef-9711-76f01cbe4f64.png)|8 OHM SPEAKER ![image](https://user-images.githubusercontent.com/120439979/210302758-e667b960-a22f-4eed-a092-1949210a2182.png)|||
 |6|BUTTONS|![image](https://user-images.githubusercontent.com/120439979/210302003-fbb7d2d6-b977-47bd-ba34-d1ba66bffc37.png)|Toggle switch button ![image](https://user-images.githubusercontent.com/120439979/210302226-7cdb4e70-8a92-43e7-ac99-0e9cbf0e7d8d.png)|ROUND BUTTON ![image](https://user-images.githubusercontent.com/120439979/210302329-db5d6c9f-57c4-4baa-8a0b-960e661f7604.png)
 
 
