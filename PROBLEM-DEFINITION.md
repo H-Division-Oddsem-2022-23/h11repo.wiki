@@ -1,5 +1,8 @@
-#|NEED STATEMENT|:INTERACTIVE TOYS FOR FUN LEARNING 
-# |1.1|:QUESTION AND ANSWER
+# NEED STATEMENT
+
+Need of an interactive toy for students which provides with description of the topic.it plays an information role 
+ 
+# 1.1:QUESTION AND ANSWER
 |SI NO|QUESTIONS|ANSWERS|OBJECTIVE|FUNCTION|CONSTRAINT|
 |----|--------------|-------------|-------|-------|--------|
 |1|What purpose should the toy serve?|The toy must be able to provide description about topic||Function||
